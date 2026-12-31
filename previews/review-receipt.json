@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 210944,
-    "path": "\\\\?\\C:\\github\\eco-intent\\limnodynastes-peronii\\dist\\limnodynastes-peronii.10d",
+    "path": "\\/?/<workspace>/eco-intent/limnodynastes-peronii/dist/limnodynastes-peronii.10d",
     "sha256": "305477a4b2f19ee6321ee11f13e1fb3b7c581d37cd4a4505a20279edc5759f2b"
   },
   "textures": {

@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/limnodynastes-peronii"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/limnodynastes-peronii"
 "@type": "HypermediaAssetManifest"
 name: "limnodynastes-peronii"
 slug: "limnodynastes-peronii"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:e58c02155103adc0a5aeebde6377b5f74b11519ada1ad48638770d4d6ba27d2f"
   pre_upgrade_sha256: "e58c02155103adc0a5aeebde6377b5f74b11519ada1ad48638770d4d6ba27d2f"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0212, 0.0012, -0.0193]
+  aabb_max_m: [0.0212, 0.0392, 0.0667]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

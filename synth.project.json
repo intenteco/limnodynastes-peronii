@@ -3,7 +3,7 @@
   "name": "limnodynastes-peronii",
   "domain": "biosphere",
   "work_packet": "TW-24",
-  "entity_iri": "https://ecopunk.org/entity/taxa/limnodynastes-peronii",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/limnodynastes-peronii",
   "entry_source": "source/limnodynastes-peronii.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",
