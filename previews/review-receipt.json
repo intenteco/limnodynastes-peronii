@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 2054400,
-    "path": "\\\\?\\C:\\github\\eco-intent\\limnodynastes-peronii\\dist\\limnodynastes-peronii-pbr.10d",
+    "path": "limnodynastes-peronii/dist/limnodynastes-peronii-pbr.10d",
     "sha256": "b40e68a853344c4f70d151407e8b1810d4c609de5c69d6dada5fbd8a82e235e8"
   },
   "textures": {
     "asset_key": "outputs/limnodynastes-peronii-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\limnodynastes-peronii\\dist\\limnodynastes-peronii.hmc",
+    "hmc_path": "limnodynastes-peronii/dist/limnodynastes-peronii.hmc",
     "hmc_sha256": "381548f440983923a0da21952d99ff85b22263e24b452ea4637db40534bbc5fe",
     "requested": 0,
     "resident": 0
